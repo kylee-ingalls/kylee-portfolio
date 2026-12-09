@@ -406,6 +406,13 @@ nav {
   margin-top: -10px;
 }
 
+.project-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  cursor: pointer;
+}
+
 /* PROJECT GRID IMAGES */
 .project-img {
   max-width: 350px;
