@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Kylee is a front-end developer and designer specializing in accessibility with multiple credentials and degrees. She is based in the United States."
+    />
+    <title>Work examples of front-end developer and UX designer - Kylee Ingalls</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chewy&family=Poppins:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <script
+      src="https://kit.fontawesome.com/89c05be8d9.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles/portfolio.css" />
+  </head>
+
+ <!-- Navigation Bar -->
+
+    <nav>
+      <div class="nav-container">
+        <a href="index.html" class="logo-text" title="Homepage">
+  Kylee
+</a>
+
+        <input type="checkbox" id="menu-toggle" />
+
+        <label for="menu-toggle" class="hamburger">
+          <span class="visually-hidden">Toggle navigation menu</span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <ul class="nav-links">
+          <li><a href="index.html" title="Homepage">Home</a></li>
+          <li><a href="about.html" title="About Kylee">About</a></li>
+          <li><a href="work.html" class="active" title="Kylee's work">Work</a></li>
+          <li><a href="contact.html" title="Contact Kylee">Contact</a></li>
+          <li><a href="images/Kylee-Ingalls-Resume.pdf" target="_blank" rel="noopener">
+  Resume
+</a>
+        </ul>
+      </div>
+    </nav>
+  
+  <body>
+    <div class="content-container container">
+      <div class="content">
+        <h1 class="mb-5">Custom coded API widget</h1>
+        <div class="project-details mb-5">
+
+  <h2>Dynamic Job Listings – BambooHR API Integration</h2>
+
+  <p class="text-muted">
+    Client: Dale Rogers Training Center |
+    Role: Front-End Developer |
+    Technologies: HTML, CSS, JavaScript, BambooHR API
+  </p>
+
+  <h3>Project Overview</h3>
+  <p>
+    I developed a custom-coded API integration to display
+    current job openings from BambooHR directly on DRTC's
+    website. The goal was to create a more seamless experience
+    for prospective applicants while making recruitment
+    content easier to access and maintain.
+  </p>
+
+  <h3>Development & Implementation</h3>
+  <p>
+    Using HTML, CSS, and JavaScript, I built a custom front-end
+    widget that connects to BambooHR's job listings API and
+    dynamically displays available positions. I developed
+    the layout and styling to align with DRTC's website design
+    and integrated the custom code into its WordPress website.
+  </p>
+
+  <h3>Project Screenshots</h3>
+
+  <!-- Add your screenshot images here -->
+
+</div>
+     <footer>
+      <div
+        class="contact-box d-flex justify-content-between align-items-center mb-5"
+      >
+        <div>
+          <h3>Work Inquiry</h3>
+          <p>Let’s create something together.</p>
+        </div>
+        <div>
+          <a href="mailto:kylee.ingalls@gmail.com" class="btn btn-branding"
+            >Contact Kylee</a
+          >
+        </div>
+      </div>
+      <div class="d-flex justify-content-center mb-3">
+        <a href="mailto:kylee.ingalls@gmail.com" class="email-link">
+          kylee.ingalls@gmail.com</a
+        >
+      </div>
+      <div class="social-links d-flex justify-content-center mb-3">
+        <a
+          href="https://www.linkedin.com/in/kylee-ingalls/"
+          aria-label="LinkedIn"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+        <a
+          href="https://github.com/kylee-ingalls"
+          aria-label="GitHub"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="fa-brands fa-github"></i>
+        </a>
+      </div>
+    </footer>
+     <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+        const navLinks = document.querySelectorAll('.nav-links a');
+  const menuToggle = document.getElementById('menu-toggle');
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      menuToggle.checked = false; // closes the menu
+    });
+  });
+    </script>
+  </body>
+</html>
